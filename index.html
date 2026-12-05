@@ -1,0 +1,47 @@
+<html>
+<head>
+ <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Final Project</h1>
+  <h2>Color 126: Fall 2026<br/>Eugene Goldin<br/><a href="https://github.com/eug-/albers.git">github.com/eug-/albers</a></h2>
+  <div id="canvas" class="canvas"></div>
+  <div id="wheel" class="wheel"></div>
+  <div id="focus-color" class="focus-color"></div>
+  <script src="script.js"></script>
+  <script>
+    function createPageElement(type, className, parent) {
+      return createElement(type, `${this.id}-${className}`, parent);
+    }
+
+    function createElement(type, className, parent) {
+      const element = document.createElement(type);
+      element.className = className;
+      if (parent) {
+        parent.appendChild(element);
+      }
+      return element;
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      let currentPlate = null;
+      const plates = [new AlbersPlate('relativity')];
+      const board = createPageElement('div', 'board', document.body);
+      const img = createPageElement('object', 'plate', board);
+      function showPlate(plate) {
+        if (currentPlate === plate) {
+          return;
+        }
+        if (currentPlate) {
+          currentPlate.stop();
+        }
+        plate.load(img);
+        currentPlate = plate;
+      }
+      showPlate(plates[0]);
+    });
+    
+  </script>
+
+</body>
+</html>
