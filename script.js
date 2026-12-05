@@ -116,7 +116,7 @@ class DragRegistry {
 }
 
 const rf = {
-  dragRegistry: new DragRegistry();
+  dragRegistry: new DragRegistry()
 }
 
 class AlbersPlate {
