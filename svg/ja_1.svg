@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 877 558.28">
-  <title>relativity</title>
-  <rect x="23.91" y="24.8" width="429.68" height="256.56" style="fill: #008e8a"/>
-  <rect x="23.91" y="281.22" width="429.68" height="249.36" style="fill: #f6851f"/>
-  <rect x="204.41" y="120.26" width="70.28" height="321.06" style="fill: #d27428"/>
-  <g class="movable">
-    <rect x="24.66" y="279.78" width="429.68" height="100.63" style="fill: #fee000"/>
-    <rect x="24.66" y="177.56" width="429.68" height="102.23" style="fill: #242662"/>
-  </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 877 559" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <path d="M69.235,42.321L288.841,42.321L288.841,526.905L69.235,526.905L69.235,42.321Z" style="fill:rgb(0,142,138);"/>
+    <path d="M571.642,42.321L788.015,42.321L788.015,526.905L571.642,526.905L571.642,42.321Z" style="fill:rgb(246,133,31);"/>
+    <path d="M204.896,244.081L661.165,244.081L661.165,323.341L204.896,323.341L204.896,244.081Z" style="fill:rgb(210,116,40);"/>
+    <g>
+        <path d="M431.595,41.475L574.604,41.475L574.604,526.059L431.595,526.059L431.595,41.475Z" style="fill:rgb(254,224,0);"/>
+        <path d="M286.327,41.475L431.609,41.475L431.609,526.059L286.327,526.059L286.327,41.475Z" style="fill:rgb(36,38,98);"/>
+    </g>
 </svg>
