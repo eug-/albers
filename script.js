@@ -119,6 +119,14 @@ const rf = {
   dragRegistry: new DragRegistry()
 }
 
+const addActiveClass = (evt) => {
+  evt.currentTarget.classList.add('is-pressed');
+}
+const removeActiveClass = (evt) => {
+  evt.currentTarget.classList.remove('is-pressed')
+};
+
+
 class AlbersPlate {
   constructor(name) {
     this.name = name;
@@ -154,7 +162,7 @@ class AlbersPlate {
       return;
     }
     const content = this.image.contentDocument;
-    const plate = content.firstChild;
+    const plate = content.children[0];
     const link = content.createElementNS("http://www.w3.org/1999/xhtml", "link");
     link.setAttribute("href", "styles.css");
     link.setAttribute("type", "text/css");
@@ -164,9 +172,15 @@ class AlbersPlate {
       // Wait for content to be laid out..
       this.scale = plate.viewBox.baseVal.height / (1.0 * plate.height.baseVal.value);
     });
-    const movable = content.getElementsByTagName('g');
+    const movable = content.getElementsByClassName('movable');
     for (var i = 0; i < movable.length; i++) {
       rf.dragRegistry.add(movable[i], plate, this.startDrag.bind(this), this.drag.bind(this), this.endDrag.bind(this));
+    }
+    const hide = content.getElementsByClassName('hide');
+    for (const el of hide) {
+      el.addEventListener('mousedown', addActiveClass);
+      el.addEventListener('mouseup', removeActiveClass);
+      el.addEventListener('mouseleave', removeActiveClass);
     }
   }
 

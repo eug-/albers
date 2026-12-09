@@ -5,13 +5,11 @@
 <body>
   <h1>Final Project</h1>
   <h2>Color 126: Fall 2026<br/>Eugene Goldin<br/><a href="https://github.com/eug-/albers.git">github.com/eug-/albers</a></h2>
-  <div id="canvas" class="canvas"></div>
-  <div id="wheel" class="wheel"></div>
-  <div id="focus-color" class="focus-color"></div>
+  <div id="thumbs" class="thumbs"></div>
   <script src="script.js"></script>
   <script>
     function createPageElement(type, className, parent) {
-      return createElement(type, `${this.id}-${className}`, parent);
+      return createElement(type, `albers-${className}`, parent);
     }
 
     function createElement(type, className, parent) {
@@ -23,9 +21,11 @@
       return element;
     }
 
+    const thumbs = document.getElementById('thumbs');
+    const plateLabels = ['eg_1', 'eg_2', 'eg_3', 'eg_4', 'eg_5', 'ja_1', 'ja_2'];
     document.addEventListener("DOMContentLoaded", () => {
       let currentPlate = null;
-      const plates = [new AlbersPlate('relativity')];
+      const plates = plateLabels.map((p)=>new AlbersPlate(p));
       const board = createPageElement('div', 'board', document.body);
       const img = createPageElement('object', 'plate', board);
       function showPlate(plate) {
@@ -39,7 +39,17 @@
         currentPlate = plate;
       }
       showPlate(plates[0]);
+      
+      for(var i = 0; i< plateLabels.length; i++) {
+        const thumb = createElement('img', 'thumb', thumbs);
+        thumb.id = i;
+        thumb.src = `svg/${plateLabels[i]}.svg`;
+        thumb.addEventListener('click', (evt) => {showPlate(plates[evt.target.id])});
+      }
     });
+    
+    
+    
     
   </script>
 

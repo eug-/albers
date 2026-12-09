@@ -1,12 +1,54 @@
+body, .focus-color {
+  background: #fff;
+  font-family:sans-serif;
+  padding: 0;
+  margin: 0;
+}
+h1, h2, p {
+  margin: 20px;
+}
+h1 {
+  font-size: 18px;
+}
+h2 {
+  font-size: 16px;
+  font-weight: normal;
+}
+label {
+  color: #666;
+  display: inline-block;
+  margin: 4px;
+  margin-right:20px;
+  width: 100px;
+  text-align: right;
+  vertical-align: middle;
+  font-variant: small-caps;
+  font-weight: bold;
+}
+a {
+  color: black;
+}
+
 .albers-board {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  top: 0;
+  position: relative;
+  min-width: 600px;
+  height: 100%;
+  min-height: 800px;
 }
 
 .albers-plate {
   max-height: 100%;
   max-width: 100%;
+}
+
+.thumbs {
+  padding:10px;
+  cursor: pointer;
+  background: #eee;
+}
+
+.thumb {
+  margin: 5px;
+  max-height: 100px;
+  max-width: 100px;
 }

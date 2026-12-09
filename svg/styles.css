@@ -1,6 +1,15 @@
-g {
+.movable {
   cursor: move;
-  stroke: black;
-  stroke-opacity: 0.4;
-  stroke-width: 0.5px;
+}
+.movable:hover {
+  opacity:0.9;
+}
+  
+.hide {
+  cursor:pointer;
+  opacity:1;
+  transition: opacity 0.4s ease-in-out;
+}
+.hide.is-pressed {
+  opacity: 0;
 }
