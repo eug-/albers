@@ -26,7 +26,7 @@
     <rect x="479.576" y="329.327" width="202.479" height="8" style="fill:rgb(252,171,148);"/>
     <rect x="479.576" y="390.964" width="202.479" height="8" style="fill:rgb(252,171,148);"/>
     <rect x="479.47" y="421.782" width="202.478" height="8" style="fill:rgb(252,171,148);"/>
-    <g>
+    <g class="movable">
         <rect x="104.576" y="98.19" width="202.479" height="8" style="fill:rgb(197,197,197);"/>
         <rect x="104.576" y="159.827" width="202.479" height="8" style="fill:rgb(197,197,197);"/>
         <rect x="104.576" y="221.463" width="202.479" height="8" style="fill:rgb(197,197,197);"/>
